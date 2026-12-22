@@ -4,7 +4,7 @@ Tags: order notes, internal notes, customer notes, orders, woocommerce
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -90,6 +90,9 @@ Yes.
 2. The settings screen.
 
 == Changelog ==
+
+= 2.1.2 =
+* Changed: the accent colour of the plugin's screens is now violet, #6d4cf9, with white text on it measured at 5.2:1. Green is kept for the success state only.
 
 = 2.1.1 =
 * Fixed: every translation call now names this plugin's own text domain. Recognising WooCommerce's automatic order notes means reading WooCommerce's own wordings in the shop's language, and that was done with 27 calls naming WooCommerce's text domain. The directory's review refused it, rightly: a plugin's translation calls must name its own domain, which is what lets the community translate it. The wordings are now read from WooCommerce's catalogue directly, which says the same thing without a translation call — and is the more honest shape, since looking up someone else's catalogue is exactly what happens.

@@ -130,3 +130,12 @@ le repérage des notes manuscrites lors du traitement d'une commande.
   anglais. Le piège est le même qu'avec l'ancien `__( …, 'woocommerce' )` : il
   porte sur le moment, pas sur la fonction. D'où la compilation paresseuse avec cache statique dans
   `Dahu_Order_Notes_Detector::get_patterns()`, jamais au chargement du fichier.
+
+
+## Couleur d'accent : violet #6d4cf9 (2.1.2, 22 décembre 2026)
+
+Le vert sarcelle (`#2bbdac` / `#1fa396`) est remplacé par le violet Dahu-Concept `#6d4cf9`
+dans `assets/css/ubac-ui.css`, identique dans les quinze extensions. Le texte posé dessus est
+blanc (5,2:1) ; l'encre sombre d'avant n'y passe plus (3,3:1). Le vert ne reste que pour
+l'état « terminé », où il signifie un succès. Les captures de la fiche montrent encore
+l'ancien vert : à refaire avant de publier cette version.

@@ -107,6 +107,9 @@ This plugin does not contact any external service.
 
 ## Changelog
 
+### 2.1.2
+- Changed: the accent colour of the plugin's screens is now violet, #6d4cf9, with white text on it measured at 5.2:1. Green is kept for the success state only.
+
 ### 2.0.0
 - First public release.
 - Detection patterns rebuilt from WooCommerce's translated strings instead of a
